@@ -26,6 +26,7 @@ It basically has
 * styleUrls - The css specification file for to stylize the html file mentioned as templateUrl.
 * title is a variable, whatever value it has will be used in the component.html file.
 
-
+## app.component.html
+This file actually loads on the browser whenever approot node gets invoked.
 
 
