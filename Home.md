@@ -26,3 +26,9 @@ Angular is a TypeScript-based web development framework that helps in building s
 
 ## Launch the App
 `http://localhost:4200/`
+
+## Install Boot Strap
+Boot strap offers some really good CSS styles so we can use it.
+<br>`npm install --save bootstrap@4`
+<br><br>Then go to `Angular.json` file -> under `styles` node give the below path
+<br><br>`node_modules/bootstrap/dist/css/bootstrap.min.css`
