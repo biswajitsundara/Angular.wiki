@@ -62,3 +62,8 @@ First time it will be blank
 * You will see heading 'Coffee House' in the browser
 * You see, the title variable is in app.component.ts file
 * And the app.component.html file refers to the variable
+
+## How does it work?
+* `index.html` file under src is the html file that gets loaded.
+* `main.ts` file is the first file that gets executed.
+* in main.ts file we can check which environment it is running 
