@@ -29,4 +29,36 @@ It basically has
 ## app.component.html
 This file actually loads on the browser whenever approot node gets invoked.
 
+`<h1>{{ title }}</h1>`
 
+## app.module.ts
+For now no need to change anything.
+<pre>
+import { BrowserModule } from '@angular/platform-browser';
+import { NgModule } from '@angular/core';
+import { AppComponent } from './app.component';
+
+@NgModule({
+  declarations: [
+    AppComponent
+  ],
+  imports: [
+    BrowserModule,
+  ],
+  providers: [],
+  bootstrap: [AppComponent]
+})
+export class AppModule { }
+</pre>
+
+## app.component.css
+First time it will be blank
+
+
+## Run the code
+`ng serve`
+
+## Observations
+* You will see heading 'Coffee House' in the browser
+* You see, the title variable is in app.component.ts file
+* And the app.component.html file refers to the variable
