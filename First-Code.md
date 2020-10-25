@@ -64,6 +64,26 @@ First time it will be blank
 * And the app.component.html file refers to the variable
 
 ## How does it work?
+<pre>├── app
+│&nbsp;&nbsp; ├── app.component.css
+│&nbsp;&nbsp; ├── app.component.html
+│&nbsp;&nbsp; ├── app.component.ts
+│&nbsp;&nbsp; ├── app.module.ts
+|                 @NgModule({
+|                 bootstrap: [AppComponent]
+|                 })
+├── index.html
+|      &lt;body&gt;
+|        &lt;app-root&gt;&lt;/app-root&gt;
+|      &lt;/body&gt;
+├── main.ts
+|     import { AppModule } from './app/app.module';
+|     platformBrowserDynamic().bootstrapModule(AppModule)
+</pre>
 * `index.html` file under src is the html file that gets loaded.
 * `main.ts` file is the first file that gets executed.
 * in main.ts file we can check which environment it is running 
+* we will see `platformBrowserDynamic().bootstrapModule(AppModule)`
+* This AppModule is imported from `import { AppModule } from './app/app.module';`
+* app.module.ts has this `bootstrap: [AppComponent]`
+* This loads the AppComponent files
