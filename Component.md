@@ -90,4 +90,32 @@ export class AppComponent {
   title = 'my-app';
 }
 </pre>    
- 
+
+## Component Selector
+The selector can be an element like how we have in the above examples `<app-menu>` or `<app-shop>` 
+<br>however we can also create the component selector as an attribute, or class name etc.
+<br>some say id selector is not supported by angular, however I have tried and it works
+
+<pre>
+//In the shop.component.ts file
+selector: '[app-menu]'
+
+//If we want to use it in the html file, we can use along with any html tag.
+&lt;div app-menu&gt; &lt;/div&gt;
+</pre>
+
+<pre>
+//In the shop.component.ts file
+selector: '.app-menu'
+
+//If we want to use it in the html file, we can use along with any html tag.
+&lt;div class="app-menu"&gt; &lt;/div&gt;
+</pre>
+
+<pre>
+//In the shop.component.ts file
+selector: '#app-menu'
+
+//If we want to use it in the html file, we can use along with any html tag.
+&lt;div id="app-menu"&gt; &lt;/div&gt;
+</pre>
