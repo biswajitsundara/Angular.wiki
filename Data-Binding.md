@@ -64,7 +64,6 @@ Here we have handled the [disabled] property, similarly we have lot of propertie
 Lets say we have a button and on click, something should happen.
 <pre>
 //html file --->
-
 &lt;button
      class="btn btn-primary"
      [disabled]="!shopStatus"
@@ -73,11 +72,15 @@ Lets say we have a button and on click, something should happen.
  &lt;/button&gt; 
  &lt;p&gt;{{menuHeader}}&lt;/p&gt;  
 
+
+
 //component file --------->
 public menuHeader="shop is closed";
  showmenu(){
       this.menuHeader="shop is open";
     }
+
+
 
 //Result
 Once the button is clicked then the paragraph text would change.
