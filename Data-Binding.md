@@ -59,3 +59,26 @@ export class ShopComponent {
 </pre>
 Here we have handled the [disabled] property, similarly we have lot of properties those we can change like 
 <p [innerText]="menuList"></p>
+
+## Event Binding
+Lets say we have a button and on click, something should happen.
+<pre>
+//html file --->
+
+&lt;button
+     class="btn btn-primary"
+     [disabled]="!shopStatus"
+     (click)="showmenu()"&gt;
+     Show Menu
+ &lt;/button&gt; 
+ &lt;p&gt;{{menuHeader}}&lt;/p&gt;  
+
+//component file --------->
+public menuHeader="shop is closed";
+ showmenu(){
+      this.menuHeader="shop is open";
+    }
+
+//Result
+Once the button is clicked then the paragraph text would change.
+</pre>
