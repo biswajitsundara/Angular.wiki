@@ -57,4 +57,5 @@ export class ShopComponent {
     
   }
 </pre>
-Here we have handled the [disabled] property, similarly we have lot of properties those we can change like [innerText]
+Here we have handled the [disabled] property, similarly we have lot of properties those we can change like 
+<p [innerText]="menuList"></p>
