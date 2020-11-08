@@ -85,3 +85,25 @@ public menuHeader="shop is closed";
 //Result
 Once the button is clicked then the paragraph text would change.
 </pre>
+
+## Passing data with event binding
+Lets say when we type something on a textbox, it should reflect immediately on a paragraph. For this we will have to pass data from the text box using event and add to the "p" tage.
+
+<pre>
+export class ShopComponent {
+   public shopName="";
+   onupdateShopName(event:Event)
+   {
+      this.shopName = (<HTMLInputElement>event.target).value; 
+   } 
+</pre>
+<pre>
+//shop.component.html
+&lt;label&gt; Shop Name &lt;/label&gt;
+&lt;input type="text" 
+ class="form-control"
+ (input)="onupdateShopName($event)"&gt;
+ &lt;p&gt;{{shopName}}&lt;/p&gt;
+</pre>
+
+## Two way binding
