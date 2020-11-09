@@ -107,3 +107,20 @@ export class ShopComponent {
 </pre>
 
 ## Two way binding
+Two way binding means both elements are bound together so if the value changes from one element, it should reflect in another. Lets say we have a textbox and one "p" element. using [(ngModel)] we can achieve this.
+
+<pre>
+//html file
+&lt;input type="text" class="form-control" [(ngModel)] = "shopName"&gt;
+
+&lt;p&gt;{{shopName}}&lt;/p&gt;
+</pre>
+
+<pre>
+//type script file
+export class ShopComponent {
+  shopName="sgfd";
+}
+</pre>
+On loading of the page, we will see the text box is pre populated with the text, now if we write something in the text box, it will reflect in the paragraph element.
+ 
