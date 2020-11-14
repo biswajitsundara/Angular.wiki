@@ -1,3 +1,26 @@
 Directives are instructions for the DOM. We can say there are two types of directives 
 * Built in (like ngIf, ngFor etc)
 * Custom directive (we can build our own directives)
+
+# ngIf
+* This is a structural directive because it can change the structure of the DOM
+* It either adds or deletes from the DOM
+* As the name indicates, it checks for a condition.
+
+<br><br>Lets say we have a paragraph and if the button is clicked then we want to show the text. Then we can use ngIf with a varible which will set true when the button is clicked so that until the button is clicked it won't display the text.
+<pre>
+//html file
+<p *ngIf="shopstatus">{{shopName}}</p>
+
+//component file
+shopstatus=false;
+
+showmenu()
+{
+   this.menuHeader="shop is open: "+this.shopName;
+   this.shopstatus=true;
+}
+
+Observation: When the button is clicked, call the showmenu() method.
+</pre>
+ 
