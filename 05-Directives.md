@@ -24,3 +24,7 @@ showmenu()
 Observation: When the button is clicked, call the showmenu() method.
 </pre>
  
+## ngIf Else
+We can also apply the else block along with ngIf. basically we will create a local reference for the else block and then along with ngIf condition we will say if --> this and then that.
+
+
