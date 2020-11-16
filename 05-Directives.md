@@ -81,3 +81,20 @@ ngClass is also an attribute type directive like ngIf. Using this we can add/rem
 
 //Observation - This will change the text color to white if the shop status = 'Shop is open'
 </pre>
+
+## ngFor
+NgFor is a structural directive. Just imagine it as a for loop that adds components to the DOM iteratively.
+Lets say if we have a list of shops and when the button is added, we need to keep adding the shop name
+<pre>
+//Shops Html file
+&lt;app-shop *ngFor="let shop of shops"&gt;&lt;/app-shop&gt;
+
+//Shops component file
+shops =['Shop 1','Shop 2'];
+shopName;
+onCreateShop()
+{
+  this.shops.push(this.shopName);
+}
+
+//Observation - Now the app-shop component will be called repeatedly every time a new value is added to shops list.
