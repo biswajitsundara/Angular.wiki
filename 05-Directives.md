@@ -28,15 +28,33 @@ Observation: When the button is clicked, call the showmenu() method.
 We can also apply the else block along with ngIf. basically we will create a local reference for the else block and then along with ngIf condition we will say if --> this and then that.
 
 <pre>
-<p *ngIf="shopstatus; else noShopStatus">{{shopName}}</p>
-<ng-template #noShopStatus>
-<p>shop name not defined</p>
- <ng-template>
+&lt;p *ngIf="shopstatus; else noShopStatus"&gt;{{shopName}}&lt;/p&gt;
+&lt;ng-template #noShopStatus&gt;
+&lt;p&gt;shop name not defined&lt;/p&gt;
+ &lt;/ng-template&gt;
 
-//Observation: The shopstatus is by default false and set to true once a button is clicked. so initially the else block will be called and display the text shop name is not defined. Once the button is clicked, it will display the shop name.
+//Observation: The shopstatus is by default false and set to true once a button is clicked. 
+so initially the else block will be called and display the text shop name is not defined. 
+Once the button is clicked, it will display the shop name.
 </pre>
 
 
 ## ngStyle
-We can conditionally apply the styles using ngStyle directive. Let's say when the shop is closed then display the text in red color and when the shop is open display it in green color.
+We can conditionally apply the styles using ngStyle directive. Let's say when the shop is closed then display the text in red color and when the shop is open display it in green color. This is attribute type directive.
 
+<pre>
+
+//HTML file
+&lt;p [ngStyle]="{backgroundColor: getColor()}"&gt;{{shopOpenStatus}}&lt;/p&gt;
+
+//Type script component file
+getColor()
+{
+     return this.shopOpenStatus === 'Shop is open' ? 'green' : 'red';
+}
+
+//If the shopStatus is shop open then the background color will be green else it will be red.
+//we can use the css property this way
+&lt;p [ngStyle]="{'background-color': getColor()}"&gt;{{shopOpenStatus}}&lt;/p&gt;
+&lt;p [ngStyle]="{'color': getColor()}"&gt;{{shopOpenStatus}}&lt;/p&gt;
+</pre>
