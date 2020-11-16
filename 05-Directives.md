@@ -58,3 +58,26 @@ getColor()
 &lt;p [ngStyle]="{'background-color': getColor()}"&gt;{{shopOpenStatus}}&lt;/p&gt;
 &lt;p [ngStyle]="{'color': getColor()}"&gt;{{shopOpenStatus}}&lt;/p&gt;
 </pre>
+
+
+## ngClass
+ngClass is also an attribute type directive like ngIf. Using this we can add/remove classes.
+
+<pre>
+
+//html file
+&lt;p [ngStyle]="{'background-color': getColor()}"
+       [ngClass] ="{open: shopOpenStatus === 'Shop is open'}"&gt;
+       {{shopOpenStatus}}
+&lt;/p&gt;
+
+//Type script component file.
+@Component({
+  selector: '#app-shop',
+  //template: '<app-menu> </app-menu>'
+  templateUrl: './shop.component.html',
+  styles: ['.open{ color:white;}']
+})
+
+//Observation - This will change the text color to white if the shop status = 'Shop is open'
+</pre>
