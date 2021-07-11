@@ -10,13 +10,14 @@ Angular is a TypeScript-based web development framework that helps in building s
 * The versions are back ward compatible.
 
 ## Pre-requisite
-* Install Node JS
+* Install Node JS  (`node -v`)
 * Install Visual Studio Code
-* Check npm is installed too.
+* Check npm is installed too (`npm -v`)
 
 ## Setup Angular CLI
 `npm install -g @angular/cli`
  
+Check the cli version `ng --version`
 ## Create first project
 `ng new my-app`
 <br>just answer 'no' to all the questions & select default CSS
