@@ -25,6 +25,8 @@ Check the cli version `ng --version`
 ## Start the App
 `ng serve`
 
+we can start and open in one command use `ng serve --open`
+
 ## Launch the App
 `http://localhost:4200/`
 
