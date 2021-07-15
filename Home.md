@@ -9,6 +9,19 @@ Angular is a TypeScript-based web development framework that helps in building s
 * A new version gets released every 6 months.
 * The versions are back ward compatible.
 
+## What is Angular
+* Angular is a framework to build client side application
+* This builds SPAs (Single page application)
+* The html view gets loaded without refreshing the page or navigating to other pages.
+* Angular uses typescript.
+
+## Advantages 
+* Angular follows modular design (components)
+* So codes are reusable and easy to maintain
+* Inbuilt features like routing, services, validations etc.
+* Codes are unit testable
+
+
 ## Pre-requisite
 * Install Node JS  (`node -v`)
 * Install Visual Studio Code
